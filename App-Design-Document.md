@@ -38,7 +38,14 @@ The first thing users will do prior to signing up is picking the language or lan
 
 #### Screens
 * Initial Landing Page
-![](https://image.ibb.co/m3n9vF/Screen_Shot_2017_07_12_at_2_00_47_PM.png)
+* Login Page
+* Sign Up Page
+* Pick Languages Pages
+* Settings Page
+* Home Page
+* Messages Page
+* Chat
+* My Dictionary Page
 
 #### External services
 * Firebase
