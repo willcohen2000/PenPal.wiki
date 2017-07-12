@@ -20,10 +20,12 @@
 ### App Design
 
 #### Objective
-The goal of this app is to enable people who are learning languages online to be able to interact with other language learners around the world. Because of the inherent nature of online courses, students often are not actually using the language that they are trying to learn, just trying to absorb as much grammar and vocabulary. For the vast majority of language learners, it is nearly impossible to truly learn a language that way. This app will supplement learning by connecting people of opposite languages to 
+The goal of this app is to enable people who are learning languages online to be able to interact with other language learners around the world. Because of the inherent nature of online courses, students often are not actually using the language that they are trying to learn, just trying to absorb as much grammar and vocabulary. For the vast majority of language learners, it is nearly impossible to truly learn a language that way. This app will supplement learning by connecting people of opposite languages so that both can benefit from the system. This is unique to us because with other services, only one person is learning the language at a time in an interaction, but here, both are advancing in their target language during a conversation.
+
+To be clear, we are not a service that teaches a language, but rather boosts outside teaching by giving people a chance to utilize what they are learning and in a real-world scenario.
 
 #### Audience
-[who is this app targeting?]
+Although we encourage anyone who is learning a language to give us a try, we are specifically targeting language learners who are using an online service to try and accomplish fluency in their given language. This is because generally, with some exceptions, people who are using these online services are not getting any opportunities to practice their knowledge with other people who are already fluent in said language. Really, anyone who is trying to learn a language can benefit immensely by using this app.
 
 #### Experience
 [how will your users interact with this app?]
