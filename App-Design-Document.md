@@ -37,7 +37,8 @@ The first thing users will do prior to signing up is picking the language or lan
 ### Technical
 
 #### Screens
-* Sign up screen
+* Initial Landing Page
+![](https://ibb.co/hwsL2v)
 
 #### External services
 * Firebase
