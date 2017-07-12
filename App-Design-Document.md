@@ -28,7 +28,7 @@ To be clear, we are not a service that teaches a language, but rather boosts out
 Although we encourage anyone who is learning a language to give us a try, we are specifically targeting language learners who are using an online service to try and accomplish fluency in their given language. This is because generally, with some exceptions, people who are using these online services are not getting any opportunities to practice their knowledge with other people who are already fluent in said language. Really, anyone who is trying to learn a language can benefit immensely by using this app.
 
 #### Experience
-[how will your users interact with this app?]
+The first thing users will do prior to signing up is picking the language or languages that they will are trying to learn. 
 
 [Back to top ^](#)
 
@@ -37,10 +37,14 @@ Although we encourage anyone who is learning a language to give us a try, we are
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Sign up screen
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Firebase
+* SDWebImage
+* FacebookLogin
+* Alamofire
+* SimpleKeychainSwift
 
 #### Views, View Controllers, and other Classes
 * Views
