@@ -53,6 +53,7 @@ The first thing users will do prior to signing up is picking the language or lan
 * FacebookLogin
 * Alamofire
 * SimpleKeychainSwift
+* AZDropdownMenu
 
 #### Views, View Controllers, and other Classes
 * Views
