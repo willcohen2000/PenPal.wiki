@@ -54,6 +54,7 @@ The first thing users will do prior to signing up is picking the language or lan
 * Alamofire
 * SimpleKeychainSwift
 * AZDropdownMenu
+* IQKeyboardManager
 
 #### Views, View Controllers, and other Classes
 * Views
