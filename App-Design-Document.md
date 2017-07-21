@@ -28,7 +28,7 @@ This is not a service that teaches a language, but rather boosts outside teachin
 This app specifically targets language learners who are using an online service to try and accomplish fluency in their given language. This is because generally, with some exceptions, people who are using these online services are not getting any opportunities to practice their knowledge with other people who are already fluent in said language. Really, anyone who is trying to learn a language can benefit immensely by using this app.
 
 #### Experience
-The first thing users will do prior to signing up is picking the language or languages that they will are trying to learn. 
+When you enter this app, you will be prompted to select the language that you want to learn, your native language, as well as four core interests of yours. Next, you will be able to see people who the app deems compatible with you to be able to interact with. Once you pair up with multiple people, you will start a conversation with these people, and begin practicing your language! You will receive constructive criticism from people you are talking to in the form of Corrections, an important feature of this app that will help you grow in the target language. As you learn new vocabulary, you can add them to your own personal dictionary, which will you will have access to as you talk to other people.
 
 [Back to top ^](#)
 
