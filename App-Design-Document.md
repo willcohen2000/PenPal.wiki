@@ -106,6 +106,6 @@ The first thing users will do prior to signing up is picking the language or lan
 * Make sure app looks good on all screen sizes
 
 #### Week 6
-* Submit to app store on Wednesday
+* Continue polishing and submit to app store
 
 [Back to top ^](#)
