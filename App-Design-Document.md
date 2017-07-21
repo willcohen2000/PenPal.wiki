@@ -97,19 +97,24 @@ The MVP of my app will give users the ability to interact with other users that 
      - Create 'Person' class & Firebase model -> 1 day
      - Create function to take compare interests with other people -> 1 day
 #### Week 2
-* Chat feature
-     - dfdf
+* N/A
 #### Week 3
-
-
+* Messages List feature
+     - Create Firebase model and class -> 1/2 day
+     - Create UI and connect to class - > 1/2 day
+* Chat Feature
+     - Use Firebase chat feature and learn API -> 1 day
+     - Design UI for chat -> 1 day
+     - Send and receive chats -> 2 days
 #### Week 4
-
-
+* Correction feature
+     - Add ability for users to be able to correct other person's chat -> 2.5 days
+     - Add ability for users to receive corrections that other people have given them -> 2.5 days
 #### Week 5
-* Hard testing, polishing everything
-* Make sure app looks good on all screen sizes
-
+* Polishing
+     - Make sure app looks good on all screen sizes -> 2 days
+     - Bug test and add things in such as alerts to users - > 3 days
 #### Week 6
-* Continue polishing and submit to app store
+* Submit to app store & continue polishing for demo day
 
 [Back to top ^](#)
