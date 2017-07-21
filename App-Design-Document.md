@@ -88,18 +88,22 @@ The first thing users will do prior to signing up is picking the language or lan
 
 ### MVP Milestones
 
+The MVP of my app will give users the ability to interact with other users that they have been matched up with based on similar interests and languages. They will also be able to correct users so that they will know what they are saying wrong, and the correct way to say things.
+
 #### Week 1
-* Create settings page
-* Finish login and profile set up
-
+* Create settings page -> 1 day
+* Finish login and profile set up -> 2hrs 
+* Begin home page to find other people 
+     - Create 'Person' class & Firebase model -> 1 day
+     - Create function to take compare interests with other people -> 1 day
 #### Week 2
-* Create 'My Dictionary' feature
-
+* Chat feature
+     - 
 #### Week 3
-* Finish home page to find other people
+
 
 #### Week 4
-* Chat feature
+
 
 #### Week 5
 * Hard testing, polishing everything
