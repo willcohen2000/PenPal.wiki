@@ -48,52 +48,64 @@ The first thing users will do prior to signing up is picking the language or lan
 * My Dictionary Page
 
 #### External services
-* Firebase
-* SDWebImage
-* FacebookLogin
-* Alamofire
-* SimpleKeychainSwift
-* AZDropdownMenu
-* IQKeyboardManager
+* IQKeyboardManagerSwift
+* Firebase/Core
+* Firebase/Auth
+* Firebase/Database
+* Firebase/Storage
+* Firebase/Messaging
+* DropDown'
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Find other people Table View Cell
+  * Pick native language cell
+  * Shadow View (add drop shadow to views)
+  * Circle Image View (make image view circular)
 * View Controllers
-  * [list all view controllers you will need]
+  * Sign up 
+  * Login 
+  * Initial Landing Page
+  * Pick target language & pick native language
+  * Home
+  * Dictionary
+  * Chat lists
+  * Messaging
+  * Correction
+  * Settings
 * Other Classes
-  * [list any other classes you will need]
+  * Find other people model
+  * User class
 
 #### Data models
-* [list all Firebase data models your app will need]
+* Messaging Chat List
+* Chat List
+* Home Model
 
 [Back to top ^](#)
 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planning your app_
-* [goals for the week]
+* Create settings page
+* Finish login and profile set up
 
 #### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Create 'My Dictionary' feature
 
 #### Week 3
-* [goals for the week]
+* Finish home page to find other people
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Chat feature
 
 #### Week 5
-_starting the polish_
-* [goals for the week]
+* Hard testing, polishing everything
+* Make sure app looks good on all screen sizes
 
 #### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Submit to app store on Wednesday
 
 [Back to top ^](#)
