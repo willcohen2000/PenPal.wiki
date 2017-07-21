@@ -98,7 +98,7 @@ The MVP of my app will give users the ability to interact with other users that 
      - Create function to take compare interests with other people -> 1 day
 #### Week 2
 * Chat feature
-     - 
+     - dfdf
 #### Week 3
 
 
